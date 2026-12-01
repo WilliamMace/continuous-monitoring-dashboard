@@ -1,0 +1,16 @@
+department,training_name,cycle,cycle_end,assigned,completed,completion_pct,as_of
+Digital Services,Security awareness,CY2026,2026-12-31,8,7,87.5,2026-12-01
+Digital Services,Phishing practicum,CY2026,2026-12-31,8,7,87.5,2026-12-01
+Digital Services,Role-based (privileged user),CY2026,2026-12-31,3,2,66.7,2026-12-01
+Records Operations,Security awareness,CY2026,2026-12-31,14,13,92.9,2026-12-01
+Records Operations,Phishing practicum,CY2026,2026-12-31,14,10,71.4,2026-12-01
+Records Operations,Role-based (privileged user),CY2026,2026-12-31,2,2,100.0,2026-12-01
+Security,Security awareness,CY2026,2026-12-31,4,4,100.0,2026-12-01
+Security,Phishing practicum,CY2026,2026-12-31,4,4,100.0,2026-12-01
+Security,Role-based (privileged user),CY2026,2026-12-31,4,3,75.0,2026-12-01
+Platform Engineering,Security awareness,CY2026,2026-12-31,6,6,100.0,2026-12-01
+Platform Engineering,Phishing practicum,CY2026,2026-12-31,6,6,100.0,2026-12-01
+Platform Engineering,Role-based (privileged user),CY2026,2026-12-31,4,4,100.0,2026-12-01
+Privacy,Security awareness,CY2026,2026-12-31,2,2,100.0,2026-12-01
+Privacy,Phishing practicum,CY2026,2026-12-31,2,2,100.0,2026-12-01
+Privacy,Role-based (privileged user),CY2026,2026-12-31,1,1,100.0,2026-12-01
