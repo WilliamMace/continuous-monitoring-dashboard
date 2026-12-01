@@ -42,7 +42,7 @@ continuous-monitoring-dashboard/
 
 ## How to run
 
-Use Python 3.11+ (3.13 was used for the sample output in this draft).
+Use Python 3.11+ (3.13 was used for the sample output).
 
 ```bash
 python3 -m venv .venv
